@@ -1,0 +1,14 @@
+El colegio nuevos horizonte desea digitizar su administracion y coordinacion academica y desea una aplicacion con las 
+siguientes caracteristicas:
+
+debe poseer clave para el docente, administrador, y secretaria
+poder registrar los estudiantes de nuevo ingreso
+Poder registrar los profesores
+Tener una base de dato de los registros
+Poder eliminar y modificar
+Poder coordinar los horarios de los profesores por asignatura
+Poder calcular y registrar las notas con el resultado
+Poder cosultar los registros de notas de los estudiantes
+Crear factura y poder imprimir o enviar a email
+Estado de cuenta de semanal de gasto y ingreso
+Mensajería solo para administración, secretaria 

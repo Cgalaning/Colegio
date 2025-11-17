@@ -1,0 +1,34 @@
+@startuml enlace
+
+    state Aplicacion{
+        state docente{
+
+        }
+
+        state Todos{
+            
+        }
+
+        state Registros{
+            
+        }
+
+        state caja{
+
+        }
+
+        state Registros: estudiantes\nprofesores
+        state docente: registro\nnotas
+        
+
+
+        Administracion --> Todos
+        Secretaria --> Registros
+        Secretaria --> caja
+        profesor --> docente
+        Secretaria --> docente
+
+
+    }
+
+@enduml
